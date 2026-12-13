@@ -1,6 +1,7 @@
 # Docker Learning
 
 
+
 <!-- BEGIN: docker-module-notes -->
 
 ## Docker Module: Containerised Flask + Redis Visit Counter
